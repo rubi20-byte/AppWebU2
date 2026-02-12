@@ -23,10 +23,10 @@
 define( 'DB_NAME', 'wordpress2' );
 
 /** Database username */
-define( 'DB_USER', 'root' );
+define( 'DB_USER', 'admin' );
 
 /** Database password */
-define( 'DB_PASSWORD', '' );
+define( 'DB_PASSWORD', 'c527504a2e76165ad8be016080a33bca80e9e3d0696919ab' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
